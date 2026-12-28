@@ -514,13 +514,6 @@ document.addEventListener('click', (e) => {
   }
 });
 
-let lastTap = 0;
-document.addEventListener('touchend', (e) => {
-  const now = Date.now();
-  if (now - lastTap < 320) e.preventDefault();
-  lastTap = now;
-}, { passive: false });
-
 setTab('listen');
 
 </script>
